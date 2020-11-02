@@ -1,3 +1,5 @@
+
+***
 # Create VM using PowerShell
 New-AzVM `
 -ResourceGroupName "azurecourse" `
