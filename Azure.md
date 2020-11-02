@@ -13,7 +13,7 @@ New-AzVM `
 -Image "Win2016Datacenter" `
 -Size "Standard_B1ms"
 
-#Create Web App with PowerShell
+# Create Web App with PowerShell
 Connect-AzAccount
 New-AzResourceGroup -Name "webapp-resourcegroup" -Location "Australia Southeast"
 New-AzAppServicePlan -ResourceGroupName "webapp-resourcegroup" -Location "Australia Southeast" -Name "webapp-appserviceplan" -Tier "Free"
